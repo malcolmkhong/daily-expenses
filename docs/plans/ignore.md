@@ -1,0 +1,1 @@
+after take photo, if there is food related, suggest what to cook based on the receipt.
